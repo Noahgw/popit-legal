@@ -1,16 +1,19 @@
 # Popit — Privacy Policy
 
-*Effective July 5, 2026*
+*Effective July 20, 2026*
 
 ## The short version
 
-Popit collects no data. Everything you enter stays on your iPhone.
+Popit collects no data. Everything you enter stays on your devices and in
+your own iCloud — we never see it.
 
 ## What Popit stores
 
-Your habits, completions, and settings are saved only in the app's private
-storage on your device. Popit has no accounts, no analytics, no ads, and makes
-no network requests. We never see your data — nobody does but you.
+Your habits, completions, and settings are saved in the app's private storage
+on your device and synced between your devices (iPhone, Apple Watch, widgets)
+through your personal, private iCloud database. That database belongs to your
+Apple Account; the developer has no access to it. Popit has no accounts of its
+own, no analytics, and no ads. Nobody sees your data but you.
 
 ## Notifications
 
@@ -26,7 +29,9 @@ payment details or identity.
 ## Deleting your data
 
 Deleting a habit removes its history immediately. Deleting the app removes
-everything.
+everything on that device; synced copies disappear from your other devices,
+and you can also remove Popit's iCloud data in Settings → Apple Account →
+iCloud → Manage Account Storage.
 
 ## Terms of Use
 
